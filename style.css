@@ -1,0 +1,87 @@
+.box{
+    width: calc(100% - 100px);
+    height: calc(100vh- 80px);
+    background-color: lightseagreen;
+    
+}
+header {
+    height: 50px;
+    background-color: rgb(55, 0, 255);
+    color: white;
+    text-align: center;
+    line-height: 50px;
+}
+section{
+    height: calc(100vh - 80px);
+    background-color: lightslategrey;
+    text-align: center;
+}
+.flex{
+    display: flex;
+    gap: 10px;
+}
+.flex div{
+    background: orangered;
+    padding: 20px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.grid div{
+    background: lightsalmon;
+    padding: 20px;
+}
+.box-2{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    animation:move 2s infinite ;
+    
+}
+@keyframes move{
+    from{
+       transform: translateX(0);
+
+    }
+    to{transform: translateX(200px);
+
+    }
+}
+.circle{
+    width: 80px;
+    height: 80px;
+    background-color: darkred;
+    border-radius: 50%;
+    animation: spin 3s infinite;
+}
+@keyframes spin{
+    0%{
+        transform: rotate(0) scale(2);
+    }
+    100%{
+        transform: rotate(360deg) scale(1.2);
+    }
+}
+.media{
+    height: 100px;
+    background-color: hotpink;
+    text-align: center;
+}
+@media (max-width:600px){
+    .media{
+        background: rgb(64, 255, 47);
+    }
+}
+@media (min-width:601px) and (max-width:900px){
+    .media{
+        background: darkolivegreen;
+    }
+}
+@media (min-width:901px){
+    .media{
+        background-color: indigo;
+    }
+
+}
